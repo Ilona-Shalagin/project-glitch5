@@ -1,0 +1,102 @@
+body{
+    font-family: Raleway,sans-serif;
+    letter-spacing: 1px;
+    color:#911F27 ;
+    background-image: url(https://cdn.glitch.me/15bc8e10-f5ce-41a9-a3af-fffaa1c16ef7%2Fimage29.jpg?v=1638923590965);
+    background-size:cover ;
+    
+}
+.box{
+    margin:auto;
+    background-color:rgba(0,0,0,.95) ;
+    outline:3px dashed#998100;
+    width: 600px;
+    height: 700px;
+}
+.heading{
+    font-size: 40px;
+    text-align: center;
+    
+}
+.subheading{
+    font-size: 30px;
+    text-align: center;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form{
+    display: grid;
+    grid-row-gap: 20px;
+    
+}
+input,select{
+    padding: 10px 15px;
+    background-color: #FCD2D1;
+}
+.form p{
+    font-weight: 600;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+}
+.result{
+    background-color:#911F27;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    font-size: 18px;
+    border-radius: 100px;
+    margin-top: 40px;
+
+}
+.result:hover{
+    transform: scale(1.03);
+    background-color:#FF0000 ;
+}
+
+@media all and (max-width:800px) {
+    body{
+        width:720px;
+        height:1000px;
+        background-repeat: no-repeat;
+      
+    }
+    .box{
+        width:550px;  
+        height:900px;  
+    }
+    .heading{
+        font-size: 35px;
+    }
+    p{
+        font-size: 25px;
+    }
+    
+}
+@media all and (max-width:500px) {
+    body{
+        width:350px;
+    }
+    .box{
+        width:300px;
+    }
+    .heading{
+        font-size: 20px;
+    }
+    img{
+        width: 100px;
+    }
+    .subheading{
+        font-size: 18px;
+    }
+    .heading{
+        font-size: 25px;
+    }
+    p{
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(https://cdn.glitch.me/15bc8e10-f5ce-41a9-a3af-fffaa1c16ef7%2Fimage29.jpg?v=1638923590965);
+    background-size: cover;
+}
+.container{
+    width:600px;
+    height: 700px;
+    margin: auto;
+    background-color: black;
+    border-radius: 5px;
+    background-color: black;
+    padding: 20px;
+}
+.heading{
+    color:white;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+}
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 12px;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+.btn{
+    width:70px;
+    align-self: center;
+    background-color: red;
+    padding: 8px;
+    margin-top:20px;
+    border: none;
+    color: white;
+}
+.btn:hover{
+    background-color: #a28661;
+}
+label{
+    color: white;
+}
+.duet{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 0;
+}
+
+@media all and (max-width:800px) {
+    body{
+        width:720px;
+        height:1000px;
+        background-repeat: no-repeat;
+        
+    }
+    .container{
+        width:570px;  
+        margin-right:10%;
+        height:900px;
+        
+    }
+    .heading{
+        font-size: 35px;
+    }
+
+    
+}
+@media all and (max-width:500px) {
+    body{
+        width:350px;
+    }
+    .container{
+        width:300px;
+    }
+    .heading{
+        font-size: 20px;
+    }
+    img{
+        width: 100px;
+    }
+}
